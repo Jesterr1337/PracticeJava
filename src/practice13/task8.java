@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task8 {public static void main(String[] args){HashMap<String,Double>menu=new HashMap<>();menu.put("Борщ",95.0);menu.put("Вареники",130.0);menu.put("Салат",85.0);menu.put("Стейк",280.0);menu.put("Суп",75.0);menu.put("Паста",160.0);String maxName="",minName="";double max=Double.NEGATIVE_INFINITY,min=Double.POSITIVE_INFINITY,sum=0;for(Map.Entry<String,Double>e:menu.entrySet()){double v=e.getValue();sum+=v;if(v>max){max=v;maxName=e.getKey();}if(v<min){min=v;minName=e.getKey();}}System.out.println("Найдорожче: "+maxName+" "+max);System.out.println("Найдешевше: "+minName+" "+min);System.out.println("Середня ціна: "+sum/menu.size());}}

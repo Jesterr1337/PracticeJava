@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task17 {public static HashMap<String,Integer>mergeStocks(HashMap<String,Integer>a,HashMap<String,Integer>b){HashMap<String,Integer>merged=new HashMap<>(a);for(Map.Entry<String,Integer>e:b.entrySet())merged.put(e.getKey(),merged.getOrDefault(e.getKey(),0)+e.getValue());return merged;}public static void main(String[] args){HashMap<String,Integer>a=new HashMap<>(),b=new HashMap<>();a.put("Хліб",10);a.put("Молоко",5);b.put("Молоко",7);b.put("Сир",3);System.out.println(mergeStocks(a,b));System.out.println("A без змін: "+a);System.out.println("B без змін: "+b);}}

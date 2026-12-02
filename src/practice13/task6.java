@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task6 {public static void addPoints(HashMap<String,Integer>map,String client,int points){if(points>0)map.put(client,map.getOrDefault(client,0)+points);}public static boolean spendPoints(HashMap<String,Integer>map,String client,int cost){int balance=map.getOrDefault(client,0);if(cost>0&&balance>=cost){map.put(client,balance-cost);return true;}return false;}public static void main(String[] args){HashMap<String,Integer>b=new HashMap<>();addPoints(b,"Максим",20);addPoints(b,"Максим",15);addPoints(b,"Анна",10);System.out.println(b);System.out.println("Списати 50: "+spendPoints(b,"Максим",50));System.out.println("Списати 25: "+spendPoints(b,"Максим",25));System.out.println(b);}}

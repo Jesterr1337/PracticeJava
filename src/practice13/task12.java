@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task12 {public static ArrayList<String>findCitiesByCountry(HashMap<String,String>map,String targetCountry){ArrayList<String>cities=new ArrayList<>();for(Map.Entry<String,String>e:map.entrySet())if(e.getValue().equals(targetCountry))cities.add(e.getKey());return cities;}public static void main(String[] args){HashMap<String,String>m=new HashMap<>();m.put("Київ","Україна");m.put("Львів","Україна");m.put("Варшава","Польща");m.put("Краків","Польща");m.put("Берлін","Німеччина");System.out.println("Україна: "+findCitiesByCountry(m,"Україна"));System.out.println("Польща: "+findCitiesByCountry(m,"Польща"));}}

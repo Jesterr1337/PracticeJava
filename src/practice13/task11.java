@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task11 {public static HashMap<String,Integer>filterPassed(HashMap<String,Integer>all,int minScore){HashMap<String,Integer>passed=new HashMap<>();for(Map.Entry<String,Integer>e:all.entrySet())if(e.getValue()>=minScore)passed.put(e.getKey(),e.getValue());return passed;}public static void main(String[] args){HashMap<String,Integer>r=new HashMap<>();r.put("Іваненко",85);r.put("Петренко",55);r.put("Сидоренко",60);r.put("Коваленко",92);r.put("Мельник",48);r.put("Шевченко",73);r.put("Бондар",59);HashMap<String,Integer>p=filterPassed(r,60);System.out.println("Початковий розмір: "+r.size());System.out.println("Склали: "+p);}}

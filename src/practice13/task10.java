@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task10 {public static void main(String[] args){HashMap<String,Integer>stock=new HashMap<>();stock.put("Хліб",5);stock.put("Молоко",0);stock.put("Сир",3);stock.put("Яблука",0);stock.put("Кава",2);stock.put("Чай",4);try{for(String k:stock.keySet())if(stock.get(k)==0)stock.remove(k);}catch(ConcurrentModificationException e){System.out.println("Очікувано отримано ConcurrentModificationException");}Iterator<Map.Entry<String,Integer>>it=stock.entrySet().iterator();while(it.hasNext()){Map.Entry<String,Integer>e=it.next();if(e.getValue()<=0)it.remove();}System.out.println("Після безпечного очищення: "+stock);}}

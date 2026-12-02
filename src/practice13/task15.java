@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task15 {public static void main(String[] args){ArrayList<String>ballots=new ArrayList<>(Arrays.asList("Анна","Максим","Олег","Анна","Ірина","Максим","Анна","Олег","Максим","Анна","Ірина","Анна"));HashMap<String,Integer>tally=new HashMap<>();for(String name:ballots)tally.put(name,tally.getOrDefault(name,0)+1);String winner="";int best=0;for(Map.Entry<String,Integer>e:tally.entrySet()){double percent=e.getValue()*100.0/ballots.size();System.out.printf("%s: %d голосів (%.1f%%)%n",e.getKey(),e.getValue(),percent);if(e.getValue()>best){best=e.getValue();winner=e.getKey();}}System.out.println("Переможець: "+winner);}}

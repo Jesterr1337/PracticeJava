@@ -1,0 +1,3 @@
+package practice13;
+import java.util.*;
+public class task14 {public static HashMap<Character,Integer>countChars(String text){HashMap<Character,Integer>m=new HashMap<>();for(char c:text.toLowerCase(Locale.ROOT).toCharArray())if(!Character.isWhitespace(c))m.put(c,m.getOrDefault(c,0)+1);return m;}public static boolean areAnagrams(String a,String b){return countChars(a).equals(countChars(b));}public static void main(String[] args){System.out.println("listen/silent: "+areAnagrams("listen","silent"));System.out.println("Java/avaj: "+areAnagrams("Java","avaj"));System.out.println("hello/world: "+areAnagrams("hello","world"));}}
